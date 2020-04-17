@@ -8,7 +8,7 @@ Topics (vulnerabilities):
 
 2. Cross-Site Scripting
 
-3. Using Components with Known Vulnerabilities
+3. [Using Components with Known Vulnerabilities](https://github.com/Kamiwackii/Rocket-Elevator-Foundation/wiki/Using-Components-with-Known-Vulnerabilities)
 
 4. Injection
 
