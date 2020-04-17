@@ -8,7 +8,7 @@
 
 * **Explain the risks**  
   
-     the risks here are very flexible, depending on what vulnerabilities each components comes with, some more impactful than others. For example, a few weeks ago, this vulnerability was found in the code and it had a moderate severity and it falls under the XSS category.
+     The risks here are very flexible, depending on what vulnerabilities each components comes with, some more impactful than others. For example, a few weeks ago, this vulnerability was found in the code and it had a moderate severity and it falls under the XSS category.
 ![vulnerable component 1](https://puu.sh/FyWeo/1c28e451bb.jpg)
 
 * **What I did to fix**  
