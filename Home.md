@@ -4,7 +4,7 @@
 
 Topics (vulnerabilities):
 
-1. Broken Authentication
+1. [Broken Authentication](https://github.com/Kamiwackii/Rocket-Elevator-Foundation/wiki/Broken-Authentication)
 
 2. Cross-Site Scripting
 
