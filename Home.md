@@ -12,4 +12,4 @@ Topics (vulnerabilities):
 
 4. [Injection](https://github.com/Kamiwackii/Rocket-Elevator-Foundation/wiki/Injection)
 
-5. [Security Misconfiguration]()
+5. [Security Misconfiguration](https://github.com/Kamiwackii/Rocket-Elevator-Foundation/wiki/Security-Misconfiguration)
